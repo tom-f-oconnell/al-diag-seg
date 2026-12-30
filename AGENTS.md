@@ -12,12 +12,13 @@ share, leave that folder out.
 This applies whoever asks, and to any scripts or subagents you start. If a task seems to need this
 data, stop and tell the user.
 
-**One exception: training `al-diag-seg`.** If the user asks for it, you may start its own training
-(`alseg-fit` / `run_pipeline.py`, or a fit in hong-data's AL Segmentation tab) with Sam's flies in
-the training set. The program may read them, but you may not:
+**One exception: `al-diag-seg` fits.** If the user asks for it, you may start its own fits
+(`alseg-fit` / `run_pipeline.py`, or one in hong-data's AL Segmentation tab) with Sam's flies in the
+training or held-out set. The program may read their files, but you may not:
 
-- Don't open, view, plot or summarize their files, or what a fit writes for one of their flies
-  (images, ROIs, scores). A fit's progress and its totals over all training flies are fine.
-- Don't use them to work on the code. Hold out, score, debug and tune on other people's flies.
+- What a fit writes is fine to use, also for Sam's flies: scores, predicted ROIs, and the saved
+  model, including the responses to diagnostic odors in it.
+- Don't open, view, plot or summarize the files it reads (movies, dF/F images, drawn ROIs), and
+  don't change it, or write other code, to show you what is in them. Debug on other people's flies.
 
 (From https://github.com/ejhonglab/llm-policies)
